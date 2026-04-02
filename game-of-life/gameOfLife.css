@@ -1,0 +1,12 @@
+:root {
+    --aliveColor: #FF748B;
+    --deadColor: #EDE8DC;
+}
+
+.dead {
+    background-color: var(--deadColor);
+}
+
+.alive {
+    background-color: var(--aliveColor);
+}

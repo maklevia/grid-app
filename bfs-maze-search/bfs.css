@@ -1,0 +1,25 @@
+:root {
+    --wallCellColor: #FF748B;
+    --justCellColor: #EDE8DC;
+}
+
+.just-cell {
+    background-color: var(--justCellColor);
+}
+
+.wall {
+    background-color: var(--wallCellColor);
+}
+
+.path-cell {
+    background-color: #768566;
+    z-index: 10;
+}
+
+.visited-cell {
+    background-color: #C1CfA1;
+}
+
+#copy {
+    margin-bottom: 5px;
+}
